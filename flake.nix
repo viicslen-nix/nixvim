@@ -55,7 +55,7 @@
         mcp-hub = sharedPackages.nvim.mcp-hub;
         mcphub-nvim = inputs.mcphub-nvim.packages.${system}.default;
         phpantom-lsp = sharedPackages.php.phpantom-lsp;
-        laravel-lsp = sharedPackages.php.laravel-lsp;
+        laravel-lsp = sharedPackages.laravel.lsp;
       in {
         # Default package is the configured Neovim
         packages = {
