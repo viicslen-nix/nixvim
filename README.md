@@ -27,7 +27,7 @@ nix run github:viicslen-nix/nixvim
 | **LSP** | intelephense, nil, ts_ls + Vue plugin, vue_ls, pyright, gopls, lua_ls, bashls, html, cssls, tailwindcss, eslint, terraformls, marksman, sqls, clangd, zls |
 | **Laravel** | laravel.nvim, `laravel_lsp` (only where `artisan` exists), neotest-pest |
 | **UI** | OneDark darker, lualine, bufferline, alpha, which-key, trouble, lspsaga |
-| **Navigation** | Telescope, snacks explorer, leap, toggleterm |
+| **Navigation** | Telescope, snacks explorer, leap, toggleterm, tabnv terminal tabs |
 | **Editing** | Treesitter, nvim-cmp + LuaSnip, comment, autopairs, surround |
 | **Git** | gitsigns, fugitive, git-conflict, gitlinker, worktrees.nvim, lazygit |
 | **Tests / debug** | neotest, nvim-dap + UI |
@@ -56,7 +56,7 @@ inputs.nixvim.packages.x86_64-linux.default.extend {phpantom.enable = true;}
 | Output | What |
 | --- | --- |
 | `packages.default` / `apps.default` | The configured Neovim |
-| `packages.<name>` | Bundled custom pieces: `laravel-nvim`, `worktrees-nvim`, `neotest-pest`, `mcphub-nvim`, `mcp-hub`, `phpantom-lsp`, `laravel-lsp` |
+| `packages.<name>` | Bundled custom pieces: `laravel-nvim`, `worktrees-nvim`, `neotest-pest`, `tabnv-nvim`, `mcphub-nvim`, `mcp-hub`, `phpantom-lsp`, `laravel-lsp` |
 | `devShells.default` | nom, alejandra |
 | `formatter`, `checks` | treefmt, statix |
 
@@ -84,6 +84,9 @@ Groups by prefix: `f` find, `g` git and LSP, `gw` worktrees, `ll` Laravel,
 | `<leader>q` | Close buffer |
 | `<C-h/j/k/l>` | Move between windows |
 | `<leader>e` / `<C-\>` | Explorer / floating terminal |
+| `<leader><leader>t` `v` `h` `f` | Terminal in a tab, vertical split, horizontal split, float |
+| `<leader><leader>n` `p` `r` `q` `s` | Next tab, previous, rename, close; SSH picker |
+| `<C-Space>` | Leave terminal mode, for Vim motions over the output (twice inside tmux) |
 | `<leader>cf` | Copy relative path |
 | `<leader>;` / `<leader>,` | Append `;` / `,` |
 | `<leader>ff` `fg` `fb` `fh` `fr` `fc` `fd` | Files, grep, buffers, help, recent, commands, diagnostics |

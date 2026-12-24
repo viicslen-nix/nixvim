@@ -14,6 +14,7 @@
   imports = [
     ./keybinds.nix
     ./phpantom.nix
+    ./tabnv.nix
   ];
 
   # Core Neovim options

@@ -52,6 +52,7 @@
         laravel-nvim = sharedPackages.nvim.laravel-nvim;
         worktrees-nvim = sharedPackages.nvim.worktrees-nvim;
         neotest-pest = sharedPackages.nvim.neotest-pest;
+        tabnv-nvim = sharedPackages.nvim.tabnv-nvim;
         mcp-hub = sharedPackages.nvim.mcp-hub;
         mcphub-nvim = inputs.mcphub-nvim.packages.${system}.default;
         phpantom-lsp = sharedPackages.php.phpantom-lsp;
@@ -63,12 +64,12 @@
             pkgs = pkgsUnfree;
             module = ./config;
             extraSpecialArgs = {
-              inherit laravel-nvim worktrees-nvim neotest-pest mcphub-nvim mcp-hub phpantom-lsp laravel-lsp;
+              inherit laravel-nvim worktrees-nvim neotest-pest tabnv-nvim mcphub-nvim mcp-hub phpantom-lsp laravel-lsp;
             };
           };
 
           # Expose custom packages
-          inherit laravel-nvim worktrees-nvim neotest-pest mcphub-nvim mcp-hub phpantom-lsp laravel-lsp;
+          inherit laravel-nvim worktrees-nvim neotest-pest tabnv-nvim mcphub-nvim mcp-hub phpantom-lsp laravel-lsp;
         };
 
         treefmt.imports = [./treefmt.nix];
