@@ -544,20 +544,10 @@
 
   # Lua configuration for custom plugins
   extraConfigLua = ''
-    -- Global border configuration for diagnostics and LSP handlers
+    -- Global border configuration for diagnostics
     vim.diagnostic.config({
       float = { border = "rounded" },
     })
-
-    vim.lsp.handlers["textDocument/hover"] = vim.lsp.with(
-      vim.lsp.handlers.hover,
-      { border = "rounded" }
-    )
-
-    vim.lsp.handlers["textDocument/signatureHelp"] = vim.lsp.with(
-      vim.lsp.handlers.signature_help,
-      { border = "rounded" }
-    )
 
     -- Laravel LSP setup (framework-aware)
     -- `artisan` only: the server rejects any other root with "Initialize
