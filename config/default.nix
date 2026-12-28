@@ -14,6 +14,7 @@
   imports = [
     ./keybinds.nix
     ./phpantom.nix
+    ./pun.nix
     ./tabnv.nix
   ];
 

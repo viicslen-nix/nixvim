@@ -56,7 +56,7 @@ inputs.nixvim.packages.x86_64-linux.default.extend {phpantom.enable = true;}
 | Output | What |
 | --- | --- |
 | `packages.default` / `apps.default` | The configured Neovim |
-| `packages.<name>` | Bundled custom pieces: `laravel-nvim`, `worktrees-nvim`, `neotest-pest`, `tabnv-nvim`, `mcphub-nvim`, `mcp-hub`, `phpantom-lsp`, `laravel-lsp` |
+| `packages.<name>` | Bundled custom pieces: `laravel-nvim`, `worktrees-nvim`, `neotest-pest`, `tabnv-nvim`, `mcphub-nvim`, `mcp-hub`, `phpantom-lsp`, `pun`, `laravel-lsp` |
 | `devShells.default` | nom, alejandra |
 | `formatter`, `checks` | treefmt, statix |
 
@@ -102,6 +102,7 @@ Groups by prefix: `f` find, `g` git and LSP, `gw` worktrees, `ll` Laravel,
 | `<leader>tt` `tf` `to` | Nearest test, file, output |
 | `<leader>db` `dc` `di` `do` `du` | Breakpoint, continue, step in, step over, DAP UI |
 | `<leader>xx` `xd` `xq` `xl` `xs` `xL` | Trouble: all, buffer, quickfix, loclist, symbols, LSP |
+| `<leader>xp` | Analyse the PHP file with Pun (projects with a `pun.toml`, which also format on save) |
 | `<M-L>` / `<M-l>` / `<M-]>` | Supermaven: accept, accept word, clear |
 
 </details>
